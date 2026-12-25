@@ -1,0 +1,16 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/numinosumworks/.github/main/profile/banner.png" alt="Numinosum Works: software with a shadow" width="100%">
+</p>
+
+**Numinosum Works** is an umbrella for tools, products and projects.
+
+The name comes from Carl Jung's *numinosum*: whatever seizes a person before they can explain it. Every project here takes its name from that vocabulary.
+
+### Imprints
+
+- **Nevertell**: games
+- **Never Explain Anything**: clothing
+
+### Contact
+
+[numinosum.works](https://numinosum.works) · [hello@numinosum.works](mailto:hello@numinosum.works)
