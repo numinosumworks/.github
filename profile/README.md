@@ -6,6 +6,16 @@
 
 The name comes from Carl Jung's *numinosum*: whatever seizes a person before they can explain it. Every project here takes its name from that vocabulary.
 
+### Works
+
+Homelab tools written in Blood and built for AI agents. They are not meant for production.
+
+| Work | What it is | Status |
+|---|---|---|
+| [**Tinctura**](https://github.com/numinosumworks/tinctura) | A small container registry | In design |
+| [**Nekyia**](https://github.com/numinosumworks/nekyia) | A gateway that follows the Kubernetes Gateway API | Planned |
+| [**Rubedo**](https://github.com/numinosumworks/rubedo) | A small, Kubernetes-compatible cluster | Planned |
+
 ### Imprints
 
 - **Nevertell**: games
