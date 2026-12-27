@@ -14,12 +14,17 @@ The organization-wide files for [Numinosum Works](https://github.com/numinosumwo
 | [`profile/banner.png`](profile/banner.png) | The banner at the top of that page |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to contribute, for every repository without its own guide |
 | [`SECURITY.md`](SECURITY.md) | How to report a security problem, for every repository without its own policy |
+| [`blood/rules.md`](blood/rules.md) | The rules for projects written in Blood. Other projects may follow different rules |
 
 ## Changing the organization page
 
 Edit `profile/README.md` and push to `main`. The organization page updates straight away.
 
 To replace the banner, export a new one from the [branding](https://github.com/numinosumworks/branding) repository and overwrite `profile/banner.png`, keeping the same file name.
+
+## Changing the Blood rules
+
+Tinctura, Nekyia and Rubedo share `blood/rules.md`, so a change there applies to all of them at once. Only the owner can approve one. A project's own exceptions go in the `RULES.md` of that project.
 
 ## Related
 
