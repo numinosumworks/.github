@@ -15,10 +15,22 @@ The organization-wide files for [Numinosum Works](https://github.com/numinosumwo
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to contribute, for every repository without its own guide |
 | [`SECURITY.md`](SECURITY.md) | How to report a security problem, for every repository without its own policy |
 | [`blood/rules.md`](blood/rules.md) | The rules for projects written in Blood. Other projects may follow different rules |
+| [`adr/`](adr/README.md) | Decisions that apply to every repository, with instructions and a template |
+| [`renovate-config.json`](renovate-config.json) | The shared Renovate settings |
+| [`.github/`](.github) | Templates for issues and pull requests, for every repository without its own |
+
+## What every repository has
+
+| File | All repositories | Blood projects |
+|---|---|---|
+| `.gitattributes`, `.editorconfig`, `.gitignore` | Yes | Yes |
+| `renovate.json`, linking to the shared settings | Only with dependencies | Yes |
+| `docs/adr/` | When there are decisions to record | Yes |
+| `RULES.md`, `AGENTS.md`, `LICENSE` | | Yes |
 
 ## Changing the organization page
 
-Edit `profile/README.md` and push to `main`. The organization page updates straight away.
+Edit `profile/README.md` and open a pull request. The organization page updates as soon as it is merged.
 
 To replace the banner, export a new one from the [branding](https://github.com/numinosumworks/branding) repository and overwrite `profile/banner.png`, keeping the same file name.
 
