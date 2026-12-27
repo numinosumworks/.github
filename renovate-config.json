@@ -1,0 +1,53 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Shared Renovate settings for Numinosum Works. Renovate only proposes updates. The owner approves each one (rule G4).",
+  "extends": [
+    "config:recommended",
+    "helpers:pinGitHubActionDigests"
+  ],
+  "automerge": false,
+  "minimumReleaseAge": "3 days",
+  "schedule": [
+    "before 8am on monday"
+  ],
+  "timezone": "Europe/Amsterdam",
+  "labels": [
+    "dependencies"
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "The Blood version a project pins (rule BL1)",
+      "managerFilePatterns": [
+        "/^package\\.blood$/",
+        "/^\\.github/workflows/[^/]+\\.ya?ml$/",
+        "/^AGENTS\\.md$/"
+      ],
+      "matchStrings": [
+        "toolchain:\\s*\"(?<currentValue>\\d+\\.\\d+\\.\\d+)\"",
+        "BLOOD_VERSION:\\s*[\"']?(?<currentValue>\\d+\\.\\d+\\.\\d+)",
+        "Use Blood (?<currentValue>\\d+\\.\\d+\\.\\d+)"
+      ],
+      "depNameTemplate": "blood",
+      "packageNameTemplate": "anomalyco/blood",
+      "datasourceTemplate": "github-releases",
+      "extractVersionTemplate": "^v(?<version>.+)$"
+    }
+  ],
+  "packageRules": [
+    {
+      "description": "Blood is upgraded in a change of its own (rule BL1)",
+      "matchDepNames": [
+        "blood"
+      ],
+      "groupName": "Blood",
+      "labels": [
+        "dependencies",
+        "blood"
+      ],
+      "prBodyNotes": [
+        "**Before merging:** the checks fail until the Blood checksums in the workflow are updated by hand from the release's `SHA256SUMS.txt`. Also use the Blood skill from the new release."
+      ]
+    }
+  ]
+}

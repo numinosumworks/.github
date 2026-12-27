@@ -177,8 +177,10 @@ A new Blood project starts from one shared template, so agents meet the same fil
 | `skills/<name>-operator/` | Running, upgrading and repairing the product |
 | `skills/<name>-developer/` | Changing, testing and releasing the code |
 | `docs/design.md` | The goal, the choices made and what was left out |
+| `docs/adr/` | Important choices and why they were made, using the [shared ADR instructions](../adr/README.md) |
 | `docs/errors.md` | Every error code with its cause and repair |
 | `evals/` | Tasks for the fresh-agent test (B6) |
+| `.gitattributes`, `.editorconfig`, `.gitignore`, `renovate.json` | The same settings as the other Blood projects |
 
 Commands every product shares: `status`, `doctor`, `upgrade`, `rollback`, `backup`, `restore` and `uninstall`.
 
