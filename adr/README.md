@@ -8,6 +8,7 @@ This folder holds decisions that apply to every repository. Decisions about one 
 |---|---|---|
 | [0001](0001-share-rules-and-settings-in-one-repository.md) | Share rules and settings in one repository | Accepted |
 | [0002](0002-license-blood-projects-under-apache-2.md) | License the Blood projects under Apache-2.0 | Accepted |
+| [0003](0003-repair-only-what-cannot-lose-data.md) | Repair automatically only when no data can be lost | Accepted |
 
 ## When to write one
 

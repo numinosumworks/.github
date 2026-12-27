@@ -21,6 +21,12 @@ body:
       label: How can it be repeated?
     validations:
       required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: For Tinctura, Nekyia and Rubedo, paste the output of the `report` command if there is one. Read it first and remove passwords, addresses and private names, because issues are public.
+      render: text
   - type: input
     id: version
     attributes:
