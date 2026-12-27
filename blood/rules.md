@@ -204,6 +204,7 @@ A new Blood project starts from one shared template, so agents meet the same fil
 | `skills/<name>-developer/` | Changing, testing and releasing the code |
 | `docs/design.md` | The goal, the choices made and what was left out |
 | `docs/adr/` | Important choices and why they were made, using the [shared ADR instructions](../adr/README.md) |
+| `CHANGELOG.md` | What changed in each release, from the first release on |
 | `docs/errors.md` | Every error code with its cause and repair |
 | `evals/` | Tasks for the fresh-agent test (B6) |
 | `.gitattributes`, `.editorconfig`, `.gitignore`, `renovate.json` | The same settings as the other Blood projects |
@@ -225,6 +226,7 @@ Commands every product shares: `status`, `doctor`, `report`, `upgrade`, `rollbac
 - [ ] Install, upgrade, rollback and uninstall were tested on a clean machine (U1 to U6)
 - [ ] Size, memory and start time are within budget (L2)
 - [ ] The release is signed (S9)
+- [ ] The version follows the [shared conventions](../CONTRIBUTING.md#versions), and `CHANGELOG.md` is up to date
 - [ ] Known limits are in the README
 - [ ] The owner approved the release
 
