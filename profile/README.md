@@ -12,7 +12,7 @@ Homelab tools written in Blood and built for AI agents. They are not meant for p
 
 | Work | What it is | Status |
 |---|---|---|
-| [**Tinctura**](https://github.com/numinosumworks/tinctura) | A small container registry | In design |
+| [**Tinctura**](https://github.com/numinosumworks/tinctura) | A small container registry | In development |
 | [**Nekyia**](https://github.com/numinosumworks/nekyia) | A gateway that follows the Kubernetes Gateway API | Planned |
 | [**Rubedo**](https://github.com/numinosumworks/rubedo) | A small, Kubernetes-compatible cluster | Planned |
 
