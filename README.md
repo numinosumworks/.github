@@ -26,6 +26,8 @@ The organization-wide files for [Numinosum Works](https://github.com/numinosumwo
 | `.gitattributes`, `.editorconfig`, `.gitignore` | Yes | Yes |
 | `renovate.json`, linking to the shared settings | Only with dependencies | Yes |
 | `docs/adr/` | When there are decisions to record | Yes |
+| `CHANGELOG.md` | | From the first release |
+| `CONTRIBUTING.md`, `SECURITY.md`, issue and pull request templates | Shared from here, so no copy is needed | Shared from here |
 | `RULES.md`, `AGENTS.md`, `LICENSE` | | Yes |
 
 ## Changing the organization page
