@@ -90,7 +90,7 @@ These codes mean the same everywhere: `APPROVAL_NEEDED`, `CHANGES_PAUSED`, `CHAN
 | Labels, annotations and controller names start with `numinosumworks.github.io/` | They do not clash with others |
 | Everything from a cluster is untrusted (S5) | Anyone who can change the cluster could otherwise give orders |
 
-**Changing k3s:** each work writes only its own file, `/etc/rancher/k3s/config.yaml.d/NAME.yaml`, adds to lists with `+` (such as `disable+`), and removes that file again when it is uninstalled (U6). It never edits a file of the owner or of another work.
+**Changing k3s:** each work writes only its own file, `/etc/rancher/k3s/config.yaml.d/NAME.yaml`, adds to lists with `+` (such as `disable+`), and removes that file again when it is uninstalled (U6). When k3s cannot read something from that file, a work may have a second file with its own name in `/etc/rancher/k3s/`, such as the registries of Tinctura, and removes it in the same way. It never edits a file of the owner or of another work.
 
 **Changing the firewall:** each work has one table with its own name, and never touches another one.
 
