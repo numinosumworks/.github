@@ -4,7 +4,7 @@
 
 ## The rules in short
 
-These rules apply only to Numinosum Works projects written in the Blood programming language: Tinctura (container registry), Nekyia (gateway), Rubedo (Kubernetes) and later Blood projects. Projects in other languages may follow different rules. Every product covered here is run by AI agents and owned by a person.
+These rules apply only to Numinosum Works projects written in the Blood programming language: Tinctura (container registry), Nekyia (gateway), Rubedo (Kubernetes-compatible cluster), Sigillum (certificates), Rosarium (GitOps and secrets), Vas (pod network and load balancer) and later Blood projects. Projects in other languages may follow different rules. Every product covered here is run by AI agents and owned by a person.
 
 1. **Agents are the main user.** Design the agent interface first and build everything else on top of it.
 2. **The owner stays in control.** Agents may look freely, change with a preview, and never do anything irreversible alone.
@@ -120,6 +120,7 @@ A product earns its place on a small home server by staying out of the way.
 | L5 | Nothing may be sent to us or anyone else without the owner turning it on. | Network traffic is recorded in tests |
 | L6 | Products should follow open standards, so people can switch to or from them. | The official conformance tests |
 | L7 | A feature that only large companies need should be left out. | Reviewed before work starts |
+| L8 | Products must follow the [agreement on how they fit together](compatibility.md): places, ports, groups, commands, answers and clusters. | The tests in that agreement |
 
 Starting budget for Tinctura: under 20 MB on disk and under 50 MB of memory when idle. These are targets, not measurements.
 
