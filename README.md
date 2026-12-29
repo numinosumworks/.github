@@ -15,6 +15,7 @@ The organization-wide files for [Numinosum Works](https://github.com/numinosumwo
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to contribute, for every repository without its own guide |
 | [`SECURITY.md`](SECURITY.md) | How to report a security problem, for every repository without its own policy |
 | [`blood/rules.md`](blood/rules.md) | The rules for projects written in Blood. Other projects may follow different rules |
+| [`blood/compatibility.md`](blood/compatibility.md) | How the projects written in Blood fit together: places, ports, groups, commands and clusters |
 | [`adr/`](adr/README.md) | Decisions that apply to every repository, with instructions and a template |
 | [`renovate-config.json`](renovate-config.json) | The shared Renovate settings |
 | [`.github/`](.github) | Templates for issues and pull requests, for every repository without its own |
@@ -38,7 +39,7 @@ To replace the banner, export a new one from the [branding](https://github.com/n
 
 ## Changing the Blood rules
 
-Tinctura, Nekyia and Rubedo share `blood/rules.md`, so a change there applies to all of them at once. Only the owner can approve one. A project's own exceptions go in the `RULES.md` of that project.
+All projects written in Blood share `blood/rules.md` and `blood/compatibility.md`, so a change there applies to all of them at once. Only the owner can approve one. A project's own exceptions go in the `RULES.md` of that project.
 
 ## Related
 
