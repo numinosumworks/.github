@@ -4,7 +4,7 @@
 
 ## The rules in short
 
-These rules apply only to Numinosum Works projects written in the Blood programming language: Tinctura (container registry), Nekyia (gateway), Sigillum (certificates), Rosarium (GitOps and secrets), Vas (pod network and load balancer) and later Blood projects. Projects in other languages may follow different rules. Every product covered here is run by AI agents and owned by a person.
+These rules apply only to Numinosum Works projects written in the Blood programming language: Tinctura (container registry), Nekyia (gateway), Sigillum (certificates), Rosarium (GitOps and secrets), Vas (pod network and load balancer), Circulatio (safe restarts), Draconis (key manager) and later Blood projects. Projects in other languages may follow different rules. Every product covered here is run by AI agents and owned by a person.
 
 1. **Agents are the main user.** Design the agent interface first and build everything else on top of it.
 2. **The owner stays in control.** Agents may look freely, change with a preview, and never do anything irreversible alone.
