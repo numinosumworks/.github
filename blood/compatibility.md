@@ -2,7 +2,7 @@
 
 2026-12-29 · Miguel Martens
 
-Tinctura, Nekyia, Rubedo, Sigillum, Rosarium and Vas each work alone (L3). This agreement makes sure that they also work next to each other and with each other, on one server or in one small cluster. It belongs to rule L8 of the [rules for Blood projects](rules.md).
+Tinctura, Nekyia, Sigillum, Rosarium and Vas each work alone (L3). This agreement makes sure that they also work next to each other and with each other, on one server or in one small cluster. It belongs to rule L8 of the [rules for Blood projects](rules.md).
 
 **For agents:** read this before you build something that installs, opens a port, writes a file for another program, talks to a cluster or answers an agent. When your project cannot follow a line, write an ADR with the status Proposed. Do not solve it silently in one project only.
 
@@ -10,11 +10,11 @@ Tinctura, Nekyia, Rubedo, Sigillum, Rosarium and Vas each work alone (L3). This 
 
 | From | To | What | How |
 |---|---|---|---|
-| Tinctura | Rubedo, k3s, Docker | Images | The standard registry interface (OCI). It runs outside the cluster (U7) |
+| Tinctura | k3s, Docker | Images | The standard registry interface (OCI). It runs outside the cluster (U7) |
 | Sigillum | Nekyia | Certificates and keys | Files in a folder, see [Private keys](#private-keys-between-works) |
-| Rosarium | Rubedo, k3s | What should run | The Kubernetes API, with server-side apply |
-| Rubedo, k3s | Nekyia | Routes and the addresses of pods | The Kubernetes API and the Gateway API |
-| Vas | Rubedo, k3s | The pod network and home addresses | The standard for network plugins (CNI) and Services of the type `LoadBalancer` |
+| Rosarium | k3s | What should run | The Kubernetes API, with server-side apply |
+| k3s | Nekyia | Routes and the addresses of pods | The Kubernetes API and the Gateway API |
+| Vas | k3s | The pod network and home addresses | The standard for network plugins (CNI) and Services of the type `LoadBalancer` |
 | Vas | Nekyia | A way from the server to every pod | Routes of Linux |
 
 They use open standards only (L6). No work reads the data folder, the socket or the memory of another one, and none needs a certain version of another one.
@@ -41,7 +41,6 @@ Each work checks before it starts whether its port is free, and names the progra
 |---|---|---|
 | Tinctura | 5000 | This server, or the home network when the owner chooses that |
 | Nekyia | 80 and 443 | The home network |
-| Rubedo | 6443 | This server, or the home network when the owner chooses that |
 | Vas | UDP 51830, for the tunnel | The other machines of the cluster |
 | Sigillum, Rosarium | None | |
 
@@ -82,9 +81,9 @@ These codes mean the same everywhere: `APPROVAL_NEEDED`, `CHANGES_PAUSED`, `CHAN
 
 | Rule | Why |
 |---|---|
-| Each work has an account of its own, with only the rights it needs, and signs in with a token | Rubedo cannot check client certificates, because Blood's encryption cannot |
-| `connect` finds k3s by itself, and also takes a file: `connect --config FILE`, a normal `kubectl` configuration with an address, an authority and a token | It then works with Rubedo without new code |
-| No work makes custom resource types of its own | The first version of Rubedo does not have them. Nekyia uses the ones of the Gateway API |
+| Each work has an account of its own, with only the rights it needs, and signs in with a token | A token can be limited and withdrawn for each work |
+| `connect` finds k3s by itself, and also takes a file: `connect --config FILE`, a normal `kubectl` configuration with an address, an authority and a token | It then works with other Kubernetes-compatible clusters without new code |
+| No work makes custom resource types of its own | Nothing extra has to be installed or upgraded in the cluster. Nekyia uses the ones of the Gateway API |
 | A work changes only objects that it made, and signs its fields with its own name (`fieldManager=NAME`) | Two works never keep reversing each other |
 | Rosarium never applies `status`, and leaves fields alone that another program owns | Nekyia and Vas write the status of routes and services |
 | Labels, annotations and controller names start with `numinosumworks.github.io/` | They do not clash with others |
@@ -110,6 +109,5 @@ Each pair is tested by the work that receives something, with the real other pro
 | k3s pulls an image through Tinctura without internet | Tinctura |
 | Rosarium applies a route, and Nekyia serves it. Rosarium does not undo the status that Nekyia writes | Rosarium |
 | Nekyia reaches a pod on another machine | Vas |
-| Rosarium, Tinctura and Nekyia work with Rubedo | Rubedo |
 
 **One test of everything together** follows when all first versions are there. On one clean machine with k3s, all works are installed. A merge then installs an app with a secret, its image comes from Tinctura, and a phone opens it under its own name with a certificate from Sigillum. Each work is then restarted, paused, upgraded and removed, while the others keep working.
