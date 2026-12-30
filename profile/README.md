@@ -14,7 +14,6 @@ Homelab tools written in Blood and built for AI agents. They are not meant for p
 |---|---|---|
 | [**Tinctura**](https://github.com/numinosumworks/tinctura) | A small container registry | In development |
 | [**Nekyia**](https://github.com/numinosumworks/nekyia) | A gateway that follows the Kubernetes Gateway API | Planned |
-| [**Rubedo**](https://github.com/numinosumworks/rubedo) | A small, Kubernetes-compatible cluster | Planned |
 | [**Sigillum**](https://github.com/numinosumworks/sigillum) | Certificates that are requested and renewed by themselves | Planned |
 | [**Rosarium**](https://github.com/numinosumworks/rosarium) | GitOps with encrypted secrets | Planned |
 | [**Vas**](https://github.com/numinosumworks/vas) | A pod network and load balancer | Planned |
