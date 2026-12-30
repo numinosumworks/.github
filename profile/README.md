@@ -17,6 +17,8 @@ Homelab tools written in Blood and built for AI agents. They are not meant for p
 | [**Sigillum**](https://github.com/numinosumworks/sigillum) | Certificates that are requested and renewed by themselves | In development |
 | [**Rosarium**](https://github.com/numinosumworks/rosarium) | GitOps with encrypted secrets | In development |
 | [**Vas**](https://github.com/numinosumworks/vas) | A pod network and load balancer | In development |
+| [**Circulatio**](https://github.com/numinosumworks/circulatio) | Restarts the machines of a cluster one at a time, safely | Planned |
+| [**Draconis**](https://github.com/numinosumworks/draconis) | A key manager whose keys can be used but not read | Planned |
 
 ### Imprints
 
